@@ -22,6 +22,31 @@
 
 .card__inner > * { margin: 0; text-wrap: balance; }
 
+/* gold corner brackets */
+.corner {
+  position: absolute;
+  width: 17%;
+  height: auto;
+  aspect-ratio: 1;
+  overflow: visible;
+}
+.c-tl { top: 0; left: 0; margin: 6.5% 0 0 6.5%; }
+.c-tr { top: 0; right: 0; margin: 6.5% 6.5% 0 0; }
+.c-bl { bottom: 0; left: 0; margin: 0 0 6.5% 6.5%; }
+.c-br { bottom: 0; right: 0; margin: 0 6.5% 6.5% 0; }
+
+/* dotted side rules running between the corners */
+.dots {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  margin: 24% 0;
+  background: radial-gradient(circle, var(--line) 1.25px, transparent 1.7px) 50% 0 / 4px 6.5px repeat-y;
+}
+.dots--left { left: 0; margin-left: calc(7.5% - 2px); }
+.dots--right { right: 0; margin-right: calc(7.5% - 2px); }
+
 /* gold-foil lettering */
 .card__inner > * {
   background-image: linear-gradient(105deg,

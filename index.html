@@ -11,6 +11,16 @@
   <link rel="stylesheet" href="css/card.css">
 </head>
 <body>
+
+  <!-- shared svg pieces -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#6e4314"/>
+        <stop offset=".45" stop-color="#a87b34"/>
+        <stop offset=".6" stop-color="#cfa65c"/>
+        <stop offset="1" stop-color="#6e4314"/>
+      </linearGradient>
       <symbol id="corner" viewBox="0 0 120 120">
         <g fill="url(#foil)">
           <rect x="4" y="4" width="98" height="6" rx="1"/>
@@ -52,6 +62,12 @@
   <main class="stage" id="invitation">
 
     <article class="card card--invite">
+      <svg class="corner c-tl" viewBox="0 0 120 120" aria-hidden="true"><use href="#corner"/></svg>
+      <svg class="corner c-tr" viewBox="0 0 120 120" aria-hidden="true"><use href="#corner" transform="translate(120 0) scale(-1 1)"/></svg>
+      <svg class="corner c-bl" viewBox="0 0 120 120" aria-hidden="true"><use href="#corner" transform="translate(0 120) scale(1 -1)"/></svg>
+      <svg class="corner c-br" viewBox="0 0 120 120" aria-hidden="true"><use href="#corner" transform="translate(120 120) scale(-1 -1)"/></svg>
+      <span class="dots dots--left" aria-hidden="true"></span>
+      <span class="dots dots--right" aria-hidden="true"></span>
 
       <div class="card__inner">
         <p class="bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>

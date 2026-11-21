@@ -7,6 +7,11 @@
   /* padding is sized from the card's own width, not the page */
   padding: calc(var(--cw) * .21) calc(var(--cw) * .125) calc(var(--cw) * .18);
   background-color: var(--paper);
+  background-image:
+    var(--paper-damask),
+    radial-gradient(ellipse at 50% 35%, rgba(255, 255, 255, .55), rgba(255, 255, 255, 0) 70%),
+    linear-gradient(160deg, #f8f2e3 0%, #f1e8d1 60%, #ebdfc2 100%);
+  background-size: 27% auto, 100% 100%, 100% 100%;
   border-radius: 3px;
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, .7),

@@ -22,6 +22,16 @@
         <stop offset=".6" stop-color="#cfa65c"/>
         <stop offset="1" stop-color="#6e4314"/>
       </linearGradient>
+      <pattern id="damask" patternUnits="userSpaceOnUse" width="160" height="160" patternTransform="scale(1.9)">
+        <g fill="none" stroke-linecap="round" stroke-width="1.4">
+          <g stroke="#fff" stroke-opacity=".06">
+            <path d="M20 80c0-30 30-42 46-26 12 12 2 30-12 24-9-4-6-16 3-14M140 80c0 30-30 42-46 26-12-12-2-30 12-24 9 4 6 16-3 14M80 20c20 6 30 22 22 38M80 140c-20-6-30-22-22-38M10 10c14 4 22 14 20 28M150 150c-14-4-22-14-20-28M100 30c8-10 22-12 30-4-10 2-20 6-30 4zM60 130c-8 10-22 12-30 4 10-2 20-6 30-4zM40 120c-10-4-14-14-10-22M120 40c10 4 14 14 10 22"/>
+          </g>
+          <g stroke="#000" stroke-opacity=".2" transform="translate(.9 1)">
+            <path d="M20 80c0-30 30-42 46-26 12 12 2 30-12 24-9-4-6-16 3-14M140 80c0 30-30 42-46 26-12-12-2-30 12-24 9 4 6 16-3 14M80 20c20 6 30 22 22 38M80 140c-20-6-30-22-22-38M10 10c14 4 22 14 20 28M150 150c-14-4-22-14-20-28M100 30c8-10 22-12 30-4-10 2-20 6-30 4zM60 130c-8 10-22 12-30 4 10-2 20-6 30-4zM40 120c-10-4-14-14-10-22M120 40c10 4 14 14 10 22"/>
+          </g>
+        </g>
+      </pattern>
       <symbol id="corner" viewBox="0 0 120 120">
         <g fill="url(#foil)">
           <rect x="4" y="4" width="98" height="6" rx="1"/>
@@ -58,6 +68,24 @@
             <span class="cover-date">02 January 2027</span>
           </p>
         </div>
+        <div class="env-face env-back" aria-hidden="true">
+          <div class="env-inside"></div>
+          <div class="env-card">
+            <svg class="mini-corner c-tl" viewBox="0 0 120 120"><use href="#corner"/></svg>
+            <svg class="mini-corner c-tr" viewBox="0 0 120 120"><use href="#corner" transform="translate(120 0) scale(-1 1)"/></svg>
+            <p class="mini-bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+            <p class="mini-names">Ramisa Tarannum Shruti<span>with</span>Md. Kabin Hasan</p>
+          </div>
+          <svg class="env-pocket" viewBox="0 0 1000 860" preserveAspectRatio="none">
+            <path d="M0 0L455 455Q500 500 545 455L1000 0V860H0Z" fill="#7a1823"/>
+            <path d="M0 0L455 455Q500 500 545 455L1000 0V860H0Z" fill="url(#damask)"/>
+            <path d="M0 860L478 512M1000 860L522 512" stroke="#000" stroke-opacity=".22" stroke-width="2.5" fill="none"/>
+            <path d="M0 856L478 508M1000 856L522 508" stroke="#fff" stroke-opacity=".06" stroke-width="2" fill="none"/>
+          </svg>
+          <div class="env-flap">
+            <svg class="flap-out" viewBox="0 0 1000 700" preserveAspectRatio="none">
+              <path d="M0 0H1000L548 560Q500 616 452 560Z" fill="#7d1a25"/>
+              <path d="M0 0H1000L548 560Q500 616 452 560Z" fill="url(#damask)"/>
             </svg>
             <svg class="flap-in" viewBox="0 0 1000 700" preserveAspectRatio="none">
               <g transform="translate(0 700) scale(1 -1)">

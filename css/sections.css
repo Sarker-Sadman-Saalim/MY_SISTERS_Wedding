@@ -72,3 +72,30 @@
 .map-btn:hover,
 .map-btn:focus-visible { transform: translateY(-2px); box-shadow: 0 14px 24px -10px rgba(74, 12, 21, .8), inset 0 1px 0 rgba(255, 255, 255, .15); }
 .map-btn:active { transform: translateY(0); }
+
+.note { line-height: 1.75; }
+
+.gift {
+  margin: 1.1em 0 1.2em !important;
+  font-size: 1.6em;
+  line-height: 1.35;
+}
+
+.signoff span { font-size: 1.05em; }
+
+/* closing line on the velvet */
+.closing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 16px;
+  text-align: center;
+}
+.closing .cover-script { font-size: clamp(44px, 9vw, 68px); }
+.closing-date {
+  margin-top: .2em;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 600;
+  letter-spacing: .35em;
+  color: var(--gold);
+}

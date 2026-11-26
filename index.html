@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="css/envelope.css">
   <link rel="stylesheet" href="css/motion.css">
   <script>document.documentElement.className += ' js';</script>
+  <link rel="stylesheet" href="css/sections.css">
 </head>
 <body class="is-locked">
 
@@ -66,6 +67,14 @@
           <path d="M70 26c8 1 14 6 16 13"/>
           <path d="M26 70c1 8 6 14 13 16"/>
         </g>
+      </symbol>
+      <symbol id="flourish" viewBox="0 0 160 20">
+        <g fill="#8a5a22">
+          <path d="M80 3l9 7-9 7-9-7z"/>
+          <circle cx="64" cy="10" r="2"/>
+          <circle cx="96" cy="10" r="2"/>
+        </g>
+        <path d="M4 10h54M102 10h54" stroke="#8a5a22" stroke-width="1.2" stroke-dasharray="1 4" stroke-linecap="round"/>
       </symbol>
     </defs>
   </svg>
@@ -160,6 +169,35 @@
         <p class="contact">Contact:<br><a href="tel:+8801711704551">01711704551</a><br><a href="tel:+8801918921570">01918921570</a></p>
       </div>
     </article>
+
+    <article class="card card--details">
+      <svg class="corner c-tl" viewBox="0 0 120 120" aria-hidden="true"><use href="#corner"/></svg>
+      <svg class="corner c-tr" viewBox="0 0 120 120" aria-hidden="true"><use href="#corner" transform="translate(120 0) scale(-1 1)"/></svg>
+      <svg class="corner c-bl" viewBox="0 0 120 120" aria-hidden="true"><use href="#corner" transform="translate(0 120) scale(1 -1)"/></svg>
+      <svg class="corner c-br" viewBox="0 0 120 120" aria-hidden="true"><use href="#corner" transform="translate(120 120) scale(-1 -1)"/></svg>
+      <span class="dots dots--left" aria-hidden="true"></span>
+      <span class="dots dots--right" aria-hidden="true"></span>
+
+      <div class="card__inner">
+        <p class="eyebrow">Counting the days, In sha Allah</p>
+
+        <div class="countdown" id="countdown">
+          <div><span data-unit="days">--</span><small>Days</small></div>
+          <div><span data-unit="hours">--</span><small>Hours</small></div>
+          <div><span data-unit="minutes">--</span><small>Minutes</small></div>
+          <div><span data-unit="seconds">--</span><small>Seconds</small></div>
+        </div>
+
+        <svg class="divider" viewBox="0 0 160 20" aria-hidden="true"><use href="#flourish"/></svg>
+
+        <p class="venue">Venue:<br><span class="venue-name">Officer’s Club</span><br>26 Bailey Road, Dhaka.</p>
+
+        <p class="map">
+          <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Officers%27%20Club%2C%2026%20Bailey%20Road%2C%20Dhaka" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+            Open in Google Maps
+          </a>
+        </p>
       </div>
     </article>
   </main>

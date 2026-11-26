@@ -28,4 +28,31 @@
   } else {
     reveal();
   }
+
+  // countdown to 02 January 2027, 1:00 pm Dhaka time
+  var countdown = document.getElementById('countdown');
+  if (countdown) {
+    var weddingAt = Date.parse('2027-01-02T13:00:00+06:00');
+    var units = {};
+    [].forEach.call(countdown.querySelectorAll('[data-unit]'), function (el) {
+      units[el.getAttribute('data-unit')] = el;
+    });
+
+    var pad = function (n) { return n < 10 ? '0' + n : String(n); };
+
+    var tick = function () {
+      var left = weddingAt - Date.now();
+      if (left <= 0) {
+        countdown.innerHTML = '<p class="countdown__done">Alhamdulillah, the blessed day is here.</p>';
+        return;
+      }
+      var s = Math.floor(left / 1000);
+      units.days.textContent = Math.floor(s / 86400);
+      units.hours.textContent = pad(Math.floor((s % 86400) / 3600));
+      units.minutes.textContent = pad(Math.floor((s % 3600) / 60));
+      units.seconds.textContent = pad(s % 60);
+      setTimeout(tick, 1000 - (Date.now() % 1000));
+    };
+    tick();
+  }
 })();

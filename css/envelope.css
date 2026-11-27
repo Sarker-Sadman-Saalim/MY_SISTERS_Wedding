@@ -1,6 +1,9 @@
 /* ---------- opening envelope ---------- */
 
 :root { --env-w: min(84vw, 520px); }
+@media (orientation: landscape) and (max-height: 560px) {
+  :root { --env-w: min(70vw, 95vh); }
+}
 
 body.is-locked { overflow: hidden; }
 

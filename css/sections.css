@@ -99,3 +99,20 @@
   letter-spacing: .35em;
   color: var(--gold);
 }
+
+@media (max-width: 600px) {
+  .br-wide { display: none; }
+  .card { padding: calc(var(--cw) * .25) calc(var(--cw) * .115) calc(var(--cw) * .22); }
+  .card--details { padding-top: calc(var(--cw) * .23); padding-bottom: calc(var(--cw) * .21); }
+  .corner { width: 19%; }
+  .dots { margin: 27% 0; }
+  .name { font-size: 1.7em; }
+  .gift { font-size: 1.45em; }
+}
+
+@media (max-width: 360px) {
+  .card { font-size: 14px; }
+  .countdown { gap: .35em; }
+  .countdown span { font-size: 1.6em; }
+  .map-btn { padding: .75em 1.1em; letter-spacing: .08em; }
+}

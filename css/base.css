@@ -18,13 +18,18 @@
 html,
 body { margin: 0; padding: 0; }
 
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
 body {
   min-height: 100vh;
+  min-height: 100svh;
   background: var(--maroon-deep);
   color: var(--ink);
   font-family: 'Fondamento', 'Palatino Linotype', Palatino, Georgia, serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+  overflow-x: hidden;
 }
 
 /* fixed velvet backdrop (background-attachment: fixed is unreliable on iOS) */

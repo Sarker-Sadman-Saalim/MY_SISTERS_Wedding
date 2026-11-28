@@ -40,19 +40,40 @@
 
     var pad = function (n) { return n < 10 ? '0' + n : String(n); };
 
+    var shown = {};
+    var timer = null;
+
+    // only touch the DOM when a number actually changes
+    var set = function (unit, value) {
+      if (shown[unit] !== value) {
+        shown[unit] = value;
+        units[unit].textContent = value;
+      }
+    };
+
+    // always worked out from the real clock, so a late or throttled
+    // tick can never leave the numbers behind
     var tick = function () {
       var left = weddingAt - Date.now();
       if (left <= 0) {
+        clearInterval(timer);
         countdown.innerHTML = '<p class="countdown__done">Alhamdulillah, the blessed day is here.</p>';
         return;
       }
       var s = Math.floor(left / 1000);
-      units.days.textContent = Math.floor(s / 86400);
-      units.hours.textContent = pad(Math.floor((s % 86400) / 3600));
-      units.minutes.textContent = pad(Math.floor((s % 3600) / 60));
-      units.seconds.textContent = pad(s % 60);
-      setTimeout(tick, 1000 - (Date.now() % 1000));
+      set('days', String(Math.floor(s / 86400)));
+      set('hours', pad(Math.floor((s % 86400) / 3600)));
+      set('minutes', pad(Math.floor((s % 3600) / 60)));
+      set('seconds', pad(s % 60));
     };
+
     tick();
+    timer = setInterval(tick, 200);
+    // catch up straight away when the phone wakes or the tab comes back
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden) tick();
+    });
+    window.addEventListener('pageshow', tick);
+    window.addEventListener('focus', tick);
   }
 })();

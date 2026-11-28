@@ -139,3 +139,15 @@
 }
 .version-switch:hover,
 .version-switch:focus-visible { color: var(--gold); border-color: var(--gold); }
+
+/* The countdown sits outside the foil text effect: browsers often skip
+   repainting text that changes inside background-clip:text, which made
+   the numbers look frozen. Solid ink here keeps every second visible. */
+.js .card__inner > .countdown.in,
+.card__inner > .countdown {
+  background: none;
+  animation: none;
+  color: var(--ink);
+  -webkit-text-fill-color: var(--ink);
+}
+.countdown span { color: #5e3711; -webkit-text-fill-color: #5e3711; }

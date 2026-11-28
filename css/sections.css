@@ -1,8 +1,8 @@
-/* ---------- second card: countdown, venue, closing ---------- */
+/* ---------- map, countdown and closing note ---------- */
 
-.card--details { padding-top: calc(var(--cw) * .19); padding-bottom: calc(var(--cw) * .17); }
 
 .eyebrow { font-size: 1.05em; margin-bottom: .7em !important; }
+.divider + .eyebrow { margin-top: 0 !important; }
 
 .countdown {
   display: grid;
@@ -45,9 +45,8 @@
   background: none !important;
 }
 
-.card--details .venue { margin-top: 0 !important; }
 
-.map { margin-top: 1.2em !important; }
+.map { margin: -.2em 0 1.4em !important; }
 .map-btn {
   display: inline-flex;
   align-items: center;
@@ -81,7 +80,15 @@
   line-height: 1.35;
 }
 
-.signoff span { font-size: 1.05em; }
+.signoff .sign {
+  display: inline-block;
+  margin-top: .1em;
+  font-family: 'Birthstone Bounce', 'Segoe Script', cursive;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 2.4em;
+  line-height: 1.2;
+}
 
 /* closing line on the velvet */
 .closing {
@@ -103,7 +110,6 @@
 @media (max-width: 600px) {
   .br-wide { display: none; }
   .card { padding: calc(var(--cw) * .25) calc(var(--cw) * .115) calc(var(--cw) * .22); }
-  .card--details { padding-top: calc(var(--cw) * .23); padding-bottom: calc(var(--cw) * .21); }
   .corner { width: 19%; }
   .dots { margin: 27% 0; }
   .name { font-size: 1.7em; }
@@ -116,3 +122,20 @@
   .countdown span { font-size: 1.6em; }
   .map-btn { padding: .75em 1.1em; letter-spacing: .08em; }
 }
+
+/* link between the updated and the original version */
+.version-switch {
+  margin-top: 2.2em;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: rgba(217, 184, 116, .55);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(217, 184, 116, .25);
+  padding-bottom: 2px;
+  transition: color .3s, border-color .3s;
+}
+.version-switch:hover,
+.version-switch:focus-visible { color: var(--gold); border-color: var(--gold); }

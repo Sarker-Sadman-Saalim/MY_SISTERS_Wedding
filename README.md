@@ -28,4 +28,4 @@ Open `index.html` in a browser.
 
 ## Deploying
 
-The site is hosted on Vercel and imported straight from this repo (framework preset "Other", no build command). Every push to `main` redeploys it.
+Hosted on GitHub Pages from the `main` branch: https://sarker-sadman-saalim.github.io/MY_SISTERS_Wedding/ . Every push to `main` updates it. The first version is at `/original/`.

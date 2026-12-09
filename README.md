@@ -30,4 +30,6 @@ Open `index.html` in a browser.
 
 ## Deploying
 
-Hosted on GitHub Pages from the `main` branch: https://sarker-sadman-saalim.github.io/MY_SISTERS_Wedding/ . Every push to `main` updates it. The first version is at `/original/`.
+Shared link: https://wedding-invitation-shruti.vercel.app (Vercel project `my-sisters-wedding`, deployed with `vercel deploy --prod` from this folder). The page's link-preview tags point here.
+
+Also on GitHub Pages from the `main` branch: https://sarker-sadman-saalim.github.io/MY_SISTERS_Wedding/ . Every push to `main` updates it. The first version is at `/original/`.

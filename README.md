@@ -2,7 +2,7 @@
 
 Online invitation for my sister's wedding, 02 January 2027, Officer's Club, Dhaka.
 
-It's a digital version of the printed card: you tap the maroon envelope, the lace flap opens, and the card slides out. After that you scroll through the invitation, a countdown, the venue with a Google Maps link, and a short note from the family.
+It's a digital version of the printed card: you tap the maroon envelope, the lace flap opens, and the card slides out. After that the whole invitation sits on one screen with no scrolling: the printed card's wording, the venue with a Google Maps link, and a countdown. `js/fit.js` shrinks the card to fit any screen.
 
 ## Files
 
@@ -14,7 +14,9 @@ css/envelope.css  envelope and the opening sequence
 css/motion.css    scroll reveal and the foil shimmer
 css/sections.css  countdown, map button, closing note
 js/envelope.js    opens the envelope
-js/main.js        reveal on scroll and the countdown
+js/main.js        reveal animation and the countdown
+js/fit.js         scales the card to fit one screen
+assets/fonts/     Brittany Signature (Creatype Studio, free for personal use) for the envelope cover
 ```
 
 Plain HTML/CSS/JS, nothing to install or build.

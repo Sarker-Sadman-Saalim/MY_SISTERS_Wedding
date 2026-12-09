@@ -1,5 +1,12 @@
 /* ---------- opening envelope ---------- */
 
+/* Brittany Signature by Creatype Studio, free for personal use */
+@font-face {
+  font-family: 'Brittany Signature';
+  src: url('../assets/fonts/BrittanySignature.ttf') format('truetype');
+  font-display: block;
+}
+
 :root { --env-w: min(84vw, 520px); }
 @media (orientation: landscape) and (max-height: 560px) {
   :root { --env-w: min(70vw, 95vh); }
@@ -52,11 +59,15 @@ body.is-locked { overflow: hidden; }
 .cover { margin: 0; display: flex; flex-direction: column; align-items: center; transform: translateY(-4%); }
 
 .cover-script {
-  font-family: 'Birthstone Bounce', 'Segoe Script', cursive;
-  font-weight: 500;
-  font-size: calc(var(--env-w) * .118);
-  line-height: 1.1;
-  padding: 0 .15em;
+  font-family: 'Brittany Signature', 'Segoe Script', cursive;
+  font-weight: 400;
+  font-size: calc(var(--env-w) * .082);
+  line-height: 1.6;
+  white-space: nowrap;
+  word-spacing: .16em;          /* airy gaps between the words, like the printed cover */
+  -webkit-text-stroke: .008em #e6c47e;   /* slightly bolder, like the foil stamp */
+  letter-spacing: .01em;
+  padding: .35em .6em .45em;     /* room for the long swashes so the gold isn't clipped */
   background: linear-gradient(100deg, #b8873a 0%, #f3d690 40%, #c99a4a 60%, #f0d38c 80%, #a87a32 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -64,11 +75,11 @@ body.is-locked { overflow: hidden; }
 }
 
 .cover-date {
-  margin-top: .3em;
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-weight: 600;
-  font-size: calc(var(--env-w) * .04);
-  letter-spacing: .06em;
+  margin-top: -.2em;
+  font-family: 'Times New Roman', Tinos, Times, 'Liberation Serif', serif;
+  font-weight: 400;
+  font-size: calc(var(--env-w) * .045);
+  letter-spacing: .02em;
   color: #e8cd8e;
 }
 

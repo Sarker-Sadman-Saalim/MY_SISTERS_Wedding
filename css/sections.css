@@ -151,3 +151,35 @@
   -webkit-text-fill-color: var(--ink);
 }
 .countdown span { color: #5e3711; -webkit-text-fill-color: #5e3711; }
+
+/* ---------- one screen, no scrolling ---------- */
+/* The whole invitation sits on a single screen. js/fit.js measures the
+   card and sets --fit so it shrinks to fit any phone or laptop display. */
+html,
+body { height: 100%; overflow: hidden; overscroll-behavior: none; }
+
+.stage {
+  position: fixed;
+  inset: 0;
+  justify-content: center;
+  gap: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.card {
+  flex: none;
+  /* js/fit.js sets the size with zoom, which re-draws the text crisply
+     at the final size (a scale transform would blur it) */
+  transform-origin: 50% 50%;
+}
+
+/* tighter spacing now that the closing note is gone */
+.venue { margin: 1em 0 .75em !important; }
+.map { margin: 0 0 .2em !important; }
+.divider { margin: 1.1em auto !important; }
+
+@media (max-width: 600px) {
+  /* keep the countdown clear of the bottom corner ornaments */
+  .card { padding-bottom: calc(var(--cw) * .25); }
+}

@@ -48,6 +48,10 @@
       if (shown[unit] !== value) {
         shown[unit] = value;
         units[unit].textContent = value;
+        // replay the little drop-in animation on the digit that changed
+        units[unit].classList.remove('tick');
+        void units[unit].offsetWidth;
+        units[unit].classList.add('tick');
       }
     };
 

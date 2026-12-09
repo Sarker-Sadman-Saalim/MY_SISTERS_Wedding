@@ -8,7 +8,7 @@
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: .6em;
-  width: min(100%, 21em);
+  width: min(100%, 17em);         /* sits between the bottom corner ornaments */
   margin: 0 auto !important;
 }
 .countdown > div {
@@ -35,6 +35,9 @@
   text-transform: uppercase;
 }
 .countdown__done { grid-column: 1 / -1; margin: .4em 0; font-size: 1.15em; }
+
+/* names never break in the middle */
+.name { white-space: nowrap; }
 
 .divider {
   display: block;
@@ -65,6 +68,7 @@
   letter-spacing: .12em;
   text-transform: uppercase;
   text-decoration: none;
+  white-space: nowrap;
   transition: transform .3s ease, box-shadow .3s ease;
 }
 .map-btn svg { width: 1.25em; height: 1.25em; fill: #e8c77e; flex: none; }
@@ -105,22 +109,6 @@
   font-weight: 600;
   letter-spacing: .35em;
   color: var(--gold);
-}
-
-@media (max-width: 600px) {
-  .br-wide { display: none; }
-  .card { padding: calc(var(--cw) * .25) calc(var(--cw) * .115) calc(var(--cw) * .22); }
-  .corner { width: 19%; }
-  .dots { margin: 27% 0; }
-  .name { font-size: 1.7em; }
-  .gift { font-size: 1.45em; }
-}
-
-@media (max-width: 360px) {
-  .card { font-size: 14px; }
-  .countdown { gap: .35em; }
-  .countdown span { font-size: 1.6em; }
-  .map-btn { padding: .75em 1.1em; letter-spacing: .08em; }
 }
 
 /* link between the updated and the original version */
@@ -174,12 +162,12 @@ body { height: 100%; overflow: hidden; overscroll-behavior: none; }
   transform-origin: 50% 50%;
 }
 
-/* tighter spacing now that the closing note is gone */
-.venue { margin: 1em 0 .75em !important; }
-.map { margin: 0 0 .2em !important; }
-.divider { margin: 1.1em auto !important; }
-
-@media (max-width: 600px) {
-  /* keep the countdown clear of the bottom corner ornaments */
-  .card { padding-bottom: calc(var(--cw) * .25); }
-}
+/* tighter spacing so the card is less tall and can be wider on phones */
+.bismillah { line-height: 1.5; margin-bottom: .4em !important; }
+.lead { margin-bottom: .85em !important; }
+.names { margin: .1em 0 .4em !important; }
+.parents { margin-bottom: 1em !important; }
+.venue { margin: .9em 0 .7em !important; }
+.map { margin: 0 !important; }
+.divider { margin: .9em auto !important; }
+.eyebrow { margin-bottom: .5em !important; }

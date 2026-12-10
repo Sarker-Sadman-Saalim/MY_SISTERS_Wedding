@@ -31,8 +31,8 @@
     after(450, function () { intro.classList.add('is-turned'); });        // back of the envelope
     after(1100, function () { intro.classList.add('is-open'); });         // lace flap lifts
     after(2050, function () { intro.classList.add('is-pulled'); });       // card slides out
-    after(3350, function () {
-      intro.classList.add('is-leaving');
+    after(3350, function () { intro.classList.add('is-leaving'); });   // envelope fades away
+    after(3800, function () {                                            // then the card arrives
       body.classList.add('is-revealed');
       announce();
     });

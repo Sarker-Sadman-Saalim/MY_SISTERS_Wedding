@@ -165,7 +165,7 @@ body.is-locked { overflow: hidden; }
   left: 0;
   top: 0;
   width: 100%;
-  height: 81.4%;
+  height: 63.64%;   /* 420 of 660: matches the flap drawing so nothing is stretched */
   transform-origin: 50% 0;
   transform-style: preserve-3d;
   transition: transform 1s cubic-bezier(.45, .05, .3, 1), z-index 0s linear .5s;
@@ -199,12 +199,12 @@ body.is-locked { overflow: hidden; }
 /* the envelope settles lower as it opens, so the lifted flap stays on screen */
 .intro.is-open .envelope { transform: translateY(calc(var(--env-w) * .22)); }
 .intro.is-pulled .envelope { transform: translateY(calc(var(--env-w) * .3)); }
-.intro.is-pulled .env-card { transform: translateY(-60%); }
+.intro.is-pulled .env-card { transform: translateY(-42%); }   /* its bottom stays hidden in the pocket */
 
 .intro.is-leaving {
   opacity: 0;
   pointer-events: none;
-  transition: opacity 1s ease .15s;
+  transition: opacity .7s ease;
 }
 .intro.is-leaving .envelope { transform: translateY(30%) scale(1.04); }
 

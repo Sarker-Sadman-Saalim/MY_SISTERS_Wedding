@@ -65,7 +65,9 @@
 .intro.is-pulled .env-card { box-shadow: 0 -4px 14px rgba(0, 0, 0, .25), 0 0 60px rgba(255, 220, 150, .35); }
 
 /* then rises towards you while the envelope falls away */
-.intro.is-leaving .env-card { transform: translateY(-75%) scale(1.35); opacity: 0; }
+/* the small card lifts and fades quickly, so it never overlaps the big one */
+.intro.is-leaving .env-card { transform: translateY(-58%) scale(1.06); opacity: 0;
+  transition: transform .6s cubic-bezier(.3, .6, .3, 1), opacity .4s ease; }
 .intro.is-leaving .envelope { transform: translateY(60%) scale(.9); }
 
 /* ===== the invitation card ===== */

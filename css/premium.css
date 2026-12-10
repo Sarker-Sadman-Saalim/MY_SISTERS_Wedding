@@ -129,7 +129,8 @@
   from { clip-path: inset(-10% 100% -10% -10%); }
   to   { clip-path: inset(-10% -10% -10% -10%); }
 }
-.js .card__inner > .date-block { transform: perspective(600px) rotateX(-55deg) scale(.9); transform-origin: 50% 0; }
+/* flat (2D) entrance: iPhone browsers misplace 3D-rotated pieces inside the card */
+.js .card__inner > .date-block { transform: translateY(14px) scale(.94); }
 .js .card__inner > .map { transform: translateY(18px) scale(.85); }
 .js .card__inner > .divider { transform: scaleX(0); filter: none; transition: opacity .6s ease, transform 1.4s cubic-bezier(.6, .05, .3, 1); }
 .js .card__inner > .countdown { transform: translateY(20px); }

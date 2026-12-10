@@ -10,13 +10,13 @@
 :root {
   /* a real invitation envelope: wide and rectangular (about 3 : 2) */
   --env-ratio: .66;
-  --env-w: min(92vw, 640px, calc((100vh - 150px) / var(--env-ratio)));
+  --env-w: min(92vw, 640px, calc((100vh - 110px) / 1.15));   /* room for the open flap above it */
 }
 @supports (height: 100dvh) {
-  :root { --env-w: min(92vw, 640px, calc((100dvh - 150px) / var(--env-ratio))); }
+  :root { --env-w: min(92vw, 640px, calc((100dvh - 110px) / 1.15)); }
 }
 @media (orientation: landscape) and (max-height: 560px) {
-  :root { --env-w: min(80vw, calc((100vh - 90px) / var(--env-ratio))); }
+  :root { --env-w: min(80vw, calc((100vh - 60px) / 1.15)); }
 }
 
 body.is-locked { overflow: hidden; }
@@ -196,7 +196,9 @@ body.is-locked { overflow: hidden; }
 
 .intro.is-open .env-flap { transform: rotateX(180deg); z-index: 1; }
 
-.intro.is-pulled .envelope { transform: translateY(24%); }
+/* the envelope settles lower as it opens, so the lifted flap stays on screen */
+.intro.is-open .envelope { transform: translateY(calc(var(--env-w) * .22)); }
+.intro.is-pulled .envelope { transform: translateY(calc(var(--env-w) * .3)); }
 .intro.is-pulled .env-card { transform: translateY(-60%); }
 
 .intro.is-leaving {

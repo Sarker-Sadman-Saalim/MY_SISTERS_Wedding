@@ -7,9 +7,16 @@
   font-display: block;
 }
 
-:root { --env-w: min(84vw, 520px); }
+:root {
+  /* a real invitation envelope: wide and rectangular (about 3 : 2) */
+  --env-ratio: .66;
+  --env-w: min(92vw, 640px, calc((100vh - 150px) / var(--env-ratio)));
+}
+@supports (height: 100dvh) {
+  :root { --env-w: min(92vw, 640px, calc((100dvh - 150px) / var(--env-ratio))); }
+}
 @media (orientation: landscape) and (max-height: 560px) {
-  :root { --env-w: min(70vw, 95vh); }
+  :root { --env-w: min(80vw, calc((100vh - 90px) / var(--env-ratio))); }
 }
 
 body.is-locked { overflow: hidden; }
@@ -33,7 +40,7 @@ body.is-locked { overflow: hidden; }
 .envelope {
   position: relative;
   width: var(--env-w);
-  height: calc(var(--env-w) * .86);
+  height: calc(var(--env-w) * var(--env-ratio));
   cursor: pointer;
   perspective: 1400px;
   outline: none;
@@ -61,7 +68,7 @@ body.is-locked { overflow: hidden; }
 .cover-script {
   font-family: 'Brittany Signature', 'Segoe Script', cursive;
   font-weight: 400;
-  font-size: calc(var(--env-w) * .082);
+  font-size: calc(var(--env-w) * .09);
   line-height: 1.6;
   white-space: nowrap;
   word-spacing: .16em;          /* airy gaps between the words, like the printed cover */
